@@ -1,0 +1,5 @@
+Deep Decision Tree overfitting analysis
+Train accuracy (deep tree): 1.0000
+Test accuracy (deep tree): 0.9333
+
+Observation: If train >> test, the deep tree is overfitting.
